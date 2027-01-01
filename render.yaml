@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: lughatana-translation-api
+    runtime: node
+    rootDir: api
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6.2-sol
+      - key: RATE_LIMIT_PER_MINUTE
+        value: 20

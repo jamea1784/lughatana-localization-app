@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "LUGHATANA Localization Studio",
+    "slug": "lughatana-arabic-localization",
+    "scheme": "lughatana",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lughatana.localization"
+    },
+    "plugins": [
+      "expo-document-picker",
+      "expo-file-system"
+    ],
+    "android": {
+      "package": "com.lughatana.localization"
+    }
+  }
+}
